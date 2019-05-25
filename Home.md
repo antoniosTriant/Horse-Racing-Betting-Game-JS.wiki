@@ -35,7 +35,8 @@ The horse gets a new speed if not getting a boost from 10 to 18 and from 15 to 2
 
 ## Horse Odds
 
-Odds on the first race after the page is refreshed are generated based on the boost chance of each horse as shown in Table 1.
+Odds on the first race after the page is refreshed are generated based on the boost chance of each horse as shown in the following table:
+<br><br>
 
 | **BOOST CHANCE (%)** | **ODDS** |
 | --- | --- |
@@ -44,9 +45,9 @@ Odds on the first race after the page is refreshed are generated based on the bo
 | 30-40 | 6-11 |
 | 40-50 | 1-6 |
 
-Table 1
-
-From the second race after page refresh and every other, only the result of the horse is taken in account for odds update, exactly as it was requested in the assignment brief. On Table 2, it is shown how odds are affected after a horse finishes a race:
+<br><br>
+From the second race after page refresh and every other, only the result of the horse is taken in account for odds update. On the table below, it is shown how odds are affected after a horse finishes a race:
+<br><br>
 
 | **POSITION** | **ODD ALTERATION** |
 | --- | --- |
@@ -55,10 +56,14 @@ From the second race after page refresh and every other, only the result of the 
 | 3RD | +5 |
 | 4TH | +10 |
 
-Table 2
-
+<br><br>
 Odds can never fall under 1. If a horse has, for example, 5 odds and wins the race, its odds will become 1.
-
+<br><br>
 Odds of a horse update whenever a horse finishes a race.
+<br><br>
+Problem with odds, is that they could be available to the user as soon as the page is refreshed but they are not. This was not considered in the initial design so a fix was not implemented. 
+<br><br>
 
-Problem with odds, is that they could be available to the user as soon as the page is refreshed but they are not. To troubleshoot this, the creation of the four horse instances, should be done in myLoadFunction and pass down to gameBegins function. This would cause a mess to other essential features such as movement. It wasn&#39;t planned correctly from the beginning, henceforth when this problem was noticed it was too late to change the code. That is why it was preferred to not implement it.
+## Known Bugs
+1. Odds are not showing up when the user refreshes the page but when the first race begins.
+2. Odds only take in account the outcome of each race. (Except the first race)
